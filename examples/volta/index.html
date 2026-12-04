@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOLTA — pedido de atendimento · demonstração</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<header><a class="wordmark" href="./" aria-label="VOLTA, início">VOLTA<span aria-hidden="true">↗</span></a><span>OFICINA DE BICICLETAS</span><span class="demo">Demonstração fictícia</span></header>
+<main>
+<section class="intro" aria-labelledby="intro-title"><p class="eyebrow">CUIDADO PARA O PRÓXIMO CAMINHO</p><h1 id="intro-title">Sua bicicleta.<br>Uma nova volta.</h1><p>Conte o que precisa. Você confere o pedido antes de finalizar e combina o horário depois.</p>
+<svg viewBox="0 0 500 270" role="img" aria-label="Desenho de uma bicicleta sobre um caminho curvo"><path d="M15 249 Q195 195 485 247" fill="none" stroke="#d9d7c6" stroke-width="3"/><g fill="none" stroke="#224d40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="117" cy="176" r="65"/><circle cx="381" cy="176" r="65"/><path d="M117 176 186 69 254 176 117 176 208 102 353 102 254 176 M381 176 342 57 375 57 M186 69 174 47 M154 47 194 47"/></g><circle cx="254" cy="176" r="13" fill="#b84625"/><path d="M254 176 277 194 295 194" fill="none" stroke="#224d40" stroke-width="5"/><circle cx="426" cy="42" r="15" fill="#b84625"/></svg>
+<p class="caption">Protótipo local. Nenhum dado é enviado ou salvo.</p></section>
+<section class="panel" id="flow" aria-labelledby="step-title">
+<ol class="steps" aria-label="Etapas do pedido"><li id="step-one" aria-current="step">1. Seu pedido</li><li id="step-two">2. Conferência</li></ol>
+<div id="entry"><h2 id="step-title" tabindex="-1">Como podemos ajudar?</h2><p>Todos os campos são obrigatórios. Use dados fictícios.</p>
+<form id="request-form"><label for="customer">Seu nome</label><input id="customer" name="customer" required maxlength="80" autocomplete="off" placeholder="Ex.: Ana Silva">
+<label for="contact">E-mail para contato</label><input id="contact" name="contact" type="email" required maxlength="160" autocomplete="off" placeholder="ana@example.com"><p class="hint">Na demonstração, não enviaremos e-mail.</p>
+<label for="service">O que sua bicicleta precisa?</label><select id="service" name="service" required><option value="">Escolha um serviço</option><option>Revisão geral</option><option value="Ajuste de freios e marchas">Freios e marchas</option><option>Avaliar um problema</option></select>
+<button type="submit">Conferir pedido <span aria-hidden="true">→</span></button><p class="hint">Esta etapa ainda não finaliza o pedido.</p></form></div>
+<div id="review" hidden><h2 id="review-title" tabindex="-1">Confira antes de finalizar</h2><p>O horário seria combinado após o contato da oficina. Este protótipo não reserva uma vaga.</p><dl><dt>Nome</dt><dd id="summary-name"></dd><dt>E-mail</dt><dd id="summary-contact"></dd><dt>Atendimento</dt><dd id="summary-service"></dd></dl><button id="confirm" type="button">Finalizar pedido simulado</button><button id="edit" class="secondary" type="button">Editar dados</button></div>
+<div id="success" hidden><p class="eyebrow">DEMONSTRAÇÃO CONCLUÍDA</p><h2 id="success-title" tabindex="-1">Pedido simulado concluído.</h2><p>Você percorreu todas as etapas. Nenhum horário foi reservado e nenhum e-mail foi enviado.</p><button id="restart" type="button">Preparar outro pedido</button></div>
+<p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+</section></main><footer>VOLTA · exercício de design e interação <span>Sem atendimento ou agendamento real.</span></footer>
+</html>

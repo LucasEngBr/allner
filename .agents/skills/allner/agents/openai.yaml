@@ -1,0 +1,6 @@
+interface:
+  display_name: "Allner"
+  short_description: "Design multidisciplinar aplicado ao projeto"
+  default_prompt: "Use $allner para revisar esta peça e melhorar a hierarquia visual."
+policy:
+  allow_implicit_invocation: true
